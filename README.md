@@ -20,5 +20,5 @@
 
 
 ## contact
-- reach me at emilyhuang@wustl.edu
+- reach me at emilyhuang405@gmail.com
 - let's connect on [linkedin](https://www.linkedin.com/in/imemilyhuang/)!
